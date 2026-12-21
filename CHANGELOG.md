@@ -15,6 +15,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   v5 to v7, `actions/upload-artifact` v4 to v7, `docker/build-push-action` v6
   to v7 and `docker/setup-buildx-action` v3 to v4.
 
+### Security
+
+* Locked dependencies with published advisories are upgraded to fixed
+  releases: certifi 2026.7.22 to 2026.11.20, urllib3 2.7.0 to 2.8.1 and the OpenTelemetry
+  packages 1.44.0 to 1.46.2 (instrumentation 0.65b0 to 0.67b2). The weekly Security workflow had been
+  failing on these since 2026-10-05.
+
 ### Fixed
 
 * `reports/` and `requirements.audit.txt` are ignored. Both are outputs of a
